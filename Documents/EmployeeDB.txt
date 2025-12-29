@@ -1,0 +1,159 @@
+use employeeDB
+
+db.employees.insertMany([
+  {
+    name: "Alice",
+    department: "HR",
+    salary: 45000,
+    age: 28,
+    experience: 3,
+    address: { street: "123 Main St", city: "New York", state: "NY", zip: "10001" },
+    skills: ["Communication", "Recruitment", "Conflict Resolution"]
+  },
+  {
+    name: "Bob",
+    department: "Engineering",
+    salary: 75000,
+    age: 32,
+    experience: 6,
+    address: { street: "456 Tech Ave", city: "San Jose", state: "CA", zip: "95110" },
+    skills: ["JavaScript", "Node.js", "MongoDB"]
+  },
+  {
+    name: "Charlie",
+    department: "Engineering",
+    salary: 60000,
+    age: 29,
+    experience: 4,
+    address: { street: "789 Code Blvd", city: "Austin", state: "TX", zip: "73301" },
+    skills: ["Python", "Django", "SQL"]
+  },
+  {
+    name: "David",
+    department: "Sales",
+    salary: 50000,
+    age: 35,
+    experience: 7,
+    address: { street: "321 Sales Rd", city: "Chicago", state: "IL", zip: "60601" },
+    skills: ["Negotiation", "CRM", "Lead Generation"]
+  },
+  {
+    name: "Eve",
+    department: "HR",
+    salary: 55000,
+    age: 26,
+    experience: 2,
+    address: { street: "555 People Ln", city: "Seattle", state: "WA", zip: "98101" },
+    skills: ["Onboarding", "Employee Engagement", "Interviewing"]
+  },
+  {
+    name: "Frank",
+    department: "Engineering",
+    salary: 80000,
+    age: 40,
+    experience: 10,
+    address: { street: "888 Backend Blvd", city: "Boston", state: "MA", zip: "02108" },
+    skills: ["Java", "Spring", "Microservices"]
+  },
+  {
+    name: "Grace",
+    department: "Sales",
+    salary: 52000,
+    age: 30,
+    experience: 5,
+    address: { street: "101 Deal St", city: "Los Angeles", state: "CA", zip: "90001" },
+    skills: ["Client Management", "Sales Strategy", "Presentation"]
+  },
+  {
+    name: "Heidi",
+    department: "Finance",
+    salary: 62000,
+    age: 33,
+    experience: 6,
+    address: { street: "202 Budget Blvd", city: "Denver", state: "CO", zip: "80202" },
+    skills: ["Accounting", "Budgeting", "Excel"]
+  },
+  {
+    name: "Ivan",
+    department: "Finance",
+    salary: 58000,
+    age: 29,
+    experience: 4,
+    address: { street: "303 Ledger Ln", city: "Phoenix", state: "AZ", zip: "85001" },
+    skills: ["Financial Analysis", "QuickBooks", "Reporting"]
+  },
+  {
+    name: "Judy",
+    department: "Engineering",
+    salary: 70000,
+    age: 27,
+    experience: 3,
+    address: { street: "404 Code Cir", city: "Atlanta", state: "GA", zip: "30301" },
+    skills: ["React", "CSS", "UI/UX"]
+  }
+])
+
+
+
+1 Find all employees in the Engineering department.
+
+2 Find employees with salary greater than 60000.
+
+3 Find employees aged between 28 and 35.
+
+4 Find employees with more than 5 years of experience in Sales.
+
+5 List top 5 highest paid employees.
+
+6 List all employees sorted by age in ascending order.
+
+7 Skip the first 3 employees and show the next 5.
+
+8 Find the 2 youngest employees in HR.
+
+9 Show the last 3 employees (by name in alphabetical order).
+
+10  Find all employees who are either in Sales or Finance
+
+11  Find employees not in the HR department.
+
+12  Find employees who are either under 30 years old or have more than 8 years of experience
+
+13  Find employees whose salary is between 55,000 and 75,000 (inclusive)
+
+14  Find employees with more than 3 years but less than 7 years of experience
+
+15  Find employees with both 'Engineering' department and salary greater than 70000.
+
+16  Find all employees who live in California (CA).
+
+17  Find employees with ZIP code 10001.
+
+18. Find all employees who have "MongoDB" as a skill.
+
+19  Find employees who know both "JavaScript" and "Node.js"
+
+20  Find employees skilled in either "React" or "Django"
+
+21   Update the salary of "Alice" to 50000.
+
+22  Update the experience of the employee named "Eve" to 3 years.
+
+23  Change the department of "Judy" to "HR".
+
+24  Set experience to 0 for all employees younger than 27.
+
+25  Add a new field status: "active" for all employees.
+
+
+Aggregations Questions
+
+26  Find all employees in California who know "JavaScript"
+
+27  Group employees by state and count how many employees each state has
+
+28 List employee names and skills who know both "React" and "MongoDB"
+
+29  Find top 3 employees with the highest salary in California
+
+30 Find employees who live in “San Jose” and have either "MongoDB" or "Node.js" skills

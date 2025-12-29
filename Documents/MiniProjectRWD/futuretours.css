@@ -1,0 +1,73 @@
+/* General styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e0f7fa;
+    padding: 20px;
+    color: #333;
+}
+
+/* Heading styles */
+h1, h2 {
+    text-align: center;
+    color: #00796b;
+    margin-bottom: 25px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #00796b;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+/* Itinerary (summary/details) styling */
+details {
+    text-align: left;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #0077b6;
+}
+
+/* Marquee images */
+marquee img {
+    width: 120px;
+    height: 100px;
+    margin: 0 10px;
+    object-fit: cover;
+    border: 3px solid #00695c;
+}
+
+/* Different shapes */
+.round {
+    border-radius: 20px;
+}
+
+.square {
+    border-radius: 0;
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+.rounded-square {
+    border-radius: 10px;
+}

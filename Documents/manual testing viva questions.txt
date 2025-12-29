@@ -1,0 +1,1149 @@
+✅ 1. Theory – Functional Testing
+
+Q1. What will happen if testing is not done?
+
+Undetected defects remain in the product.
+
+Leads to failures in production, customer dissatisfaction, financial loss, safety issues.
+
+Q2. Why at all testing is required?
+
+To ensure software meets requirements.
+
+To identify and fix defects before release.
+
+To improve quality, reliability, and customer satisfaction.
+
+Q3. What is functional testing? When it is done?
+
+Testing software against functional requirements (SRS/FRS).
+
+Done after development, during system testing, acceptance testing, and regression testing.
+
+Q4. What do you check in functional testing?
+
+Input validation, output correctness, business rules, workflows, error messages, database updates.
+
+Q5. Name 5 differences between black box and white box testing.
+
+Black Box Testing	White Box Testing
+Based on requirements	Based on code
+Tester need not know code	Tester must know code
+Focus: functionality	Focus: logic, structure
+Done by testers	Mostly done by developers
+Techniques: BVA, ECP	Techniques: path testing, code coverage
+
+Q6. Why black box testing is done?
+
+To validate functional behavior without worrying about internal code.
+
+Ensures software works as per user requirements.
+
+Q7. What do you mean by defect? Give 3 functionality defects.
+
+Defect: Deviation from expected behavior.
+Examples:
+
+Login fails with valid credentials.
+
+“Add to cart” not updating cart count.
+
+Wrong total amount in bill calculation.
+
+Q8. What will happen if regression testing is not done after defect fixing?
+
+Fix may break other functionality.
+
+Old defects may reappear.
+
+Software becomes unstable.
+
+Q9. How will you use SRS in testing?
+
+Derive test cases from SRS.
+
+Map each requirement with test cases (RTM).
+
+Q10. How will you confirm that you have tested all requirements?
+
+By preparing and reviewing RTM (Requirement Traceability Matrix).
+
+Q11. If requirement changes, how will you know which test cases to change?
+
+Using RTM: it shows mapping of requirement → test case.
+
+Q12. What is RTM? Why is it used?
+
+Document linking requirements with test cases.
+
+Used to ensure 100% coverage and impact analysis.
+
+Q13. How will you select test cases for regression testing?
+
+Select based on:
+
+Recently modified modules.
+
+High-risk/critical areas.
+
+Frequently used features.
+
+Defect-prone areas.
+
+Q14. What you will do in smoke testing? Why?
+
+Execute basic test cases to ensure build is stable.
+
+Done before detailed testing.
+
+Q15. After defect fixing – Re-testing or Regression testing? Explain.
+
+First Re-testing → check if defect is fixed.
+
+Then Regression testing → check if fix broke other areas.
+
+Q16. What do you mean by ‘Expected results’? Why write them?
+
+Predicted output for given input.
+
+Needed to compare actual vs expected and decide pass/fail.
+
+Q17. What is test data?
+
+Input values used to execute test cases.
+
+Q18. Valid vs Invalid data?
+
+Valid: meets input conditions (e.g., age = 25, email = abc@gmail.com
+).
+
+Invalid: does not meet conditions (e.g., age = -5, email = abc@).
+
+Q19. What is positive testing? Why?
+
+Testing with valid data to ensure system works.
+
+Q20. Why negative testing? Examples?
+
+To check system handles invalid inputs gracefully.
+
+Example: enter alphabets in phone number field; enter special chars in name field.
+
+Q21. What is ECP (Equivalence Class Partitioning)? Why used?
+
+Dividing input data into valid/invalid classes, pick one from each.
+
+Example: Age field 18–60 → valid class (20), invalid (<18, >60).
+
+Q22. What is BVA (Boundary Value Analysis)? Why used?
+
+Test values at boundaries, as errors occur there.
+
+Example: Age 18–60 → test 17,18,60,61.
+
+Q23. What do you mean by interface? Example?
+
+A point of interaction between two components.
+
+Example: ATM interface between user and banking system.
+
+Q24. What is integration (not integration testing)? Examples?
+
+Combining two or more modules to work together.
+
+Example: Payment gateway integration with shopping site; login module with database.
+
+Q25. What do you mean by test coverage?
+
+Measure of how much requirement/code is tested.
+
+Black box: coverage via RTM.
+
+White box: coverage via code metrics (statement/branch coverage).
+
+Q26. Different approaches of integration?
+
+Big bang, Top-down, Bottom-up, Sandwich/Hybrid.
+
+Q27. Explain Top Down approach. What is top module?
+
+Start testing from top-level modules, stubs used for lower modules.
+
+Top module = main controlling module.
+
+Q28. Explain Bottom Up approach. What is bottom module?
+
+Start testing from lower modules, drivers used for higher modules.
+
+Bottom module = lowest level function.
+
+Q29. What you need to know before testing application?
+
+Requirements (SRS/FRS), architecture, environment setup, dependencies.
+
+Q30. Different sections in a test case?
+
+ID, Title, Precondition, Steps, Test Data, Expected Result, Actual Result, Status.
+
+Q31. What you do in test execution?
+
+Run test cases, log results, report defects.
+
+Q32. Can expected result be blank?
+
+No, otherwise you can’t decide pass/fail.
+
+Q33. Application works on dev machine but not tester’s – reasons?
+
+Environment mismatch, missing dependencies, wrong configuration, database issues.
+
+Q34. Methods/techniques of static testing?
+
+Reviews, walkthroughs, inspections.
+
+Q35. What is reliable software?
+
+Works without failure under given conditions for a period of time.
+
+Q36. Example of non-testable requirement?
+
+“System should be user-friendly” (subjective, not measurable).
+
+Q37. When will you need stub?
+
+In Top-down integration (simulate lower modules).
+
+Q38. When will you need driver?
+
+In Bottom-up integration (simulate higher modules).
+
+Q39. What defects black box cannot find?
+
+Code quality issues, hidden errors, memory leaks, dead code.
+
+Q40. What acceptance testing is needed?
+
+To confirm software meets business needs before release.
+
+Q41. At what levels is functional testing done?
+
+Unit, Integration, System, Acceptance.
+
+Q42. What is beta testing?
+
+Testing by end users at customer site before release.
+
+Q43. Can retesting be seen as confirmation testing?
+
+Yes, retesting confirms the defect is fixed.
+
+Q44. Is regression done once or multiple times? Why?
+
+Multiple times, as new fixes/changes may impact system again.
+
+Q45. Which is requirement-based testing – BBT or WBT?
+
+Black Box Testing.
+
+Q46. What is a use case? How test it?
+
+Document describing user interactions with system to achieve a goal.
+
+Create test cases for each flow (main + alternate paths).
+
+👉 Would you like me to continue with Section 2 – Other Testing next, in the same structured format?
+
+You said:
+yes
+ChatGPT said:
+
+Perfect 👍 Let’s continue with Section 2 – Other Testing in the same structured, crisp, interview-ready style.
+
+✅ 2. Theory – Other Testing
+
+Q1. Explain and Give 5 examples of User Interface (UI) testing.
+
+UI testing checks look, feel, and ease of interaction.
+
+Examples:
+
+Alignment of buttons/fields.
+
+Font size & color consistency.
+
+Scroll bars working correctly.
+
+Proper error messages displayed.
+
+Responsiveness (page adjusts to different resolutions).
+
+Q2. Explain and give 3 examples of Usability testing.
+
+Usability = how easy software is for end users.
+
+Examples:
+
+Navigation should be simple (menu hierarchy clear).
+
+“Search” feature should give quick results.
+
+Help text/tooltips available when user gets stuck.
+
+Q3. Why performance testing is done?
+
+To check system’s speed, scalability, and stability under load.
+
+Ensures system handles expected user traffic.
+
+Q4. Which types of testing are important for web applications?
+
+Functional testing.
+
+Performance testing.
+
+Security testing.
+
+Compatibility (browser/device/OS).
+
+Usability testing.
+
+Q5. What is browser compatibility testing?
+
+Testing app in different browsers (Chrome, Firefox, Edge, Safari) to ensure consistent behavior.
+
+Q6. Can you do basic functional security testing? How?
+
+Yes:
+
+Try login with wrong credentials.
+
+Verify password is masked.
+
+Check password reset flow.
+
+Test unauthorized access to pages.
+
+Q7. Give 3 examples of UI related defects.
+
+Button hidden behind banner.
+
+Misaligned text fields.
+
+“Submit” button cut off in small screen.
+
+Q8. What do you mean by compatibility?
+
+Ability of software to work across different environments (OS, browsers, hardware).
+
+Q9. Why installation testing is needed? What should be checked?
+
+To verify software installs, uninstalls, and upgrades properly.
+
+Check: disk space, shortcuts created, registry entries, rollback on failure.
+
+Q10. Which level of testing covers performance/security/compatibility? Why?
+
+System testing (non-functional testing).
+
+Because it checks whole application behavior under real-like conditions.
+
+Q11. Where we use cyclomatic complexity? What is its use?
+
+Used in white-box testing.
+
+Measures number of independent paths in code.
+
+Helps in achieving basis path coverage.
+
+Q12. Which type of defects white box testing cannot locate?
+
+Missing functionality.
+
+Requirement gaps.
+
+Usability issues.
+
+Q13. Difference between Load, Stress, and Endurance testing?
+
+Load testing: system behavior under expected load.
+
+Stress testing: system behavior under extreme load.
+
+Endurance testing: performance over long time (memory leaks, stability).
+
+Q14. Difference between Functional testing and Performance testing?
+
+Functional	Performance
+Validates features against requirements	Validates speed, stability, scalability
+Focus on what system does	Focus on how fast system works
+Manual or automation	Needs performance tools (JMeter, LoadRunner)
+Done at all levels	Done at system level
+
+Q15. What do you need to do non-functional testing?
+
+Proper test environment.
+
+Tools (e.g., JMeter, LoadRunner).
+
+Metrics (response time, throughput).
+
+Workload model (number of users, scenarios).
+
+✅ That completes Section 2 (Other Testing).
+
+👉 Do you want me to move on to Section 3 – Process (STLC, V-model, strategies, planning, defect lifecycle, etc.) next?
+
+You said:
+yes
+ChatGPT said:
+
+Great 🚀 Let’s move on to Section 3 – Process. I’ll keep the same interview-ready Q&A format for clarity.
+
+✅ 3. Theory – Process
+
+Q1. What is testing? Why is it required?
+
+Testing: Process of verifying and validating a software product against requirements.
+
+Why: To detect defects early, ensure quality, reliability, customer satisfaction, and reduce production failures.
+
+Q2. What is STLC?
+
+Software Testing Life Cycle → Phases followed during testing process.
+
+Phases: Requirement Analysis → Test Planning → Test Design → Test Environment Setup → Test Execution → Test Closure.
+
+Q3. How is STLC related to SDLC?
+
+STLC is part of SDLC.
+
+Every SDLC phase has corresponding testing activities.
+
+Example: During Requirement phase (SDLC), Requirement Analysis is done (STLC).
+
+Q4. Which phases of STLC have you worked on? What were your deliverables?
+
+Requirement Analysis → RTM, requirement review report.
+
+Test Planning → Test Plan, estimation.
+
+Test Design → Test cases, test data.
+
+Test Execution → Test logs, defect reports.
+
+Closure → Test summary report.
+
+Q5. What is V-model? Draw & Explain.
+
+V-Model = Verification & Validation model.
+
+Development (left side) and Testing (right side) go in parallel.
+
+Example mapping:
+
+Requirement ↔ Acceptance testing
+
+Design ↔ System testing
+
+Module design ↔ Integration testing
+
+Coding ↔ Unit testing
+
+Q6. What does V-model indicate?
+
+Each development phase has a corresponding test phase.
+
+Testing starts early, runs parallel with development.
+
+Q7. Why is there a link shown between V-model left and right side activities?
+
+To ensure each development phase is verified and validated by matching test activities.
+
+Q8. What do you mean by test strategy? Who decides it?
+
+High-level approach of testing (scope, types, tools, risk, resources).
+
+Decided by Test Manager or Project Manager.
+
+Q9. What is test plan? What are its important sections?
+
+Document describing scope, objective, approach, resources, and schedule of testing.
+
+Sections:
+
+Scope (what to test, what not to test)
+
+Approach (techniques, tools)
+
+Resources (team, tools, environment)
+
+Schedule (timeline, milestones)
+
+Deliverables (test cases, reports, defect logs)
+
+Q10. How can defects be prevented from getting into the application?
+
+Requirement reviews, code reviews, static testing, unit testing, early involvement of testers.
+
+Q11. What causes defects in the application?
+
+Misunderstood requirements, design flaws, coding errors, environment issues, integration problems.
+
+Q12. What are different levels of testing?
+
+Unit, Integration, System, Acceptance.
+
+Q13. What are different methods of testing?
+
+Static vs Dynamic testing.
+
+Manual vs Automation testing.
+
+Q14. What are different types of testing?
+
+Functional (black box).
+
+Non-functional (performance, security, usability).
+
+Maintenance (regression, re-testing).
+
+Q15. How can you participate in testing the application without looking at it?
+
+By reviewing requirements, test plan, test cases (static testing).
+
+Q16. What is review?
+
+Examination of documents/work products (SRS, test cases, code).
+
+Q17. As a tester, what reviews can you do?
+
+Requirement review, Test case review, Test plan review.
+
+Q18. When will testing start?
+
+As soon as requirements are available (requirement review phase).
+
+Q19. What is entry criteria?
+
+Conditions to start testing. Example: build available, environment ready, test data prepared.
+
+Q20. When can one stop testing? (Exit criteria)
+
+When coverage is met, defect rate is low, deadlines reached, or all test cases executed.
+
+Q21. What is difference between test plan and test case?
+
+Test plan: Strategy and scope of testing.
+
+Test case: Step-by-step method to test functionality.
+
+Q22. If all test cases pass, is it good or bad? Why?
+
+Not always good. Could mean:
+
+Test cases missed important scenarios.
+
+Wrong expected results.
+
+Needs review to ensure complete coverage.
+
+Q23. If developer is not accepting defect, what could be reasons?
+
+Misunderstood requirement.
+
+Environment mismatch.
+
+Expected result not clear.
+
+Q24. What is defect lifecycle? What does tester do?
+
+States: New → Open → Fixed → Retest → Verified/Closed → Reopen → Deferred.
+
+Tester logs defects, retests after fix, verifies closure.
+
+Q25. Are all defects fixed by developers? If not, what happens?
+
+No. Some are deferred (future release), rejected (not valid), or duplicate.
+
+Q26. Difference between verification and validation?
+
+Verification: Are we building the product right? (reviews, walkthroughs).
+
+Validation: Are we building the right product? (testing).
+
+Q27. What will happen if verification is not done?
+
+Defects may enter design/code stage → higher cost of fixing later.
+
+Q28. What documents/outputs can be verified?
+
+SRS, Design docs, Test plan, Test cases, Code.
+
+Q29. What is prioritization of test cases? Why needed?
+
+Executing most critical test cases first.
+
+Needed when limited time/resources.
+
+Q30. What problems can occur during testing project?
+
+Requirement changes, unstable builds, time crunch, environment issues.
+
+Q31. Why unit testing is done by developers?
+
+They know internal code.
+
+Ensures each module works correctly before integration.
+
+Q32. Which is costlier – fixing defect in testing or in requirement review? Why?
+
+Fixing in requirement review is cheaper.
+
+If caught later, rework is higher (design + code + test).
+
+Q33. Difference between sanity testing and verification?
+
+Sanity: Quick test to check specific functionality works.
+
+Verification: Static review of documents.
+
+Q34. Difference between severity and priority?
+
+Severity: Impact of defect on system.
+
+Priority: Urgency to fix defect.
+
+Examples:
+
+High severity: Payment deducted but order not placed.
+
+High priority: Spelling mistake in home page title.
+
+Low severity: Misalignment of text.
+
+Low priority: Minor bug in rarely used feature.
+
+Q35. Major tasks in test planning?
+
+Define scope, objectives, resources, schedule, entry/exit criteria, risks, tools.
+
+Q36. What you will do once test execution is complete?
+
+Prepare test summary report, defect analysis, lessons learned.
+
+Q37. When can you say testing is completed?
+
+All test cases executed, coverage achieved, no critical defects open, exit criteria met.
+
+Q38. What is system testing?
+
+End-to-end testing of complete system as per requirements.
+
+Q39. Why write test cases? What happens if not written?
+
+For consistency, reusability, and traceability.
+
+If not, coverage gaps & missed scenarios.
+
+Q40. If reviewing colleague’s test cases, what check?
+
+Requirement coverage, clarity, correctness, completeness, expected result defined.
+
+✅ That covers Section 3 – Process fully.
+
+👉 Do you want me to go next with Section 4 – Application Testing (test scenarios for apps like Google, ATM, Online Shopping, etc.)?
+
+You said:
+yes
+ChatGPT said:
+
+Awesome 👍 Now let’s go to Section 4 – Application Testing. This section is mostly about test scenarios, test data, and negative cases. I’ll keep it practical and interview-focused.
+
+✅ 4. Application – Functional Testing
+Q1. Test Scenarios (Functional + Negative) for Common Applications
+
+a) Google (Search Engine)
+
+Functional:
+
+Search with valid keyword.
+
+Search with empty input.
+
+Search with long query.
+
+Search with special characters.
+
+Verify “Did you mean” suggestion.
+
+Negative:
+
+Enter unsupported language text.
+
+Use SQL injection in search box.
+
+b) Email Application (e.g., Gmail)
+
+Functional:
+
+Login with valid credentials.
+
+Compose & send email.
+
+Attach file & send.
+
+Reply/Forward mail.
+
+Delete email.
+
+Negative:
+
+Wrong credentials.
+
+Invalid attachment type.
+
+c) ATM Machine
+
+Functional:
+
+Insert card & enter PIN.
+
+Withdraw cash (valid balance).
+
+Check balance.
+
+Mini statement.
+
+Negative:
+
+Wrong PIN entered 3 times.
+
+Insufficient balance withdrawal.
+
+d) Ticket Booking System (Train/Movie)
+
+Functional:
+
+Search for tickets by date & destination.
+
+Book ticket & confirm payment.
+
+Cancel ticket.
+
+Print/Download ticket.
+
+Negative:
+
+Select invalid date (past date).
+
+Payment failed scenario.
+
+e) Online Shopping Application
+
+Functional:
+
+Search product.
+
+Add to cart.
+
+Checkout & payment.
+
+Apply discount coupon.
+
+Negative:
+
+Invalid coupon code.
+
+Enter quantity greater than stock.
+
+f) Online Examination System
+
+Functional:
+
+Login as student.
+
+Start exam & submit answers.
+
+Timer countdown.
+
+Result displayed.
+
+Negative:
+
+Force refresh during exam.
+
+Invalid login.
+
+g) Facebook / Chat Application
+
+Functional:
+
+Post status.
+
+Send friend request.
+
+Send/Receive chat.
+
+Upload photo.
+
+Negative:
+
+Post empty status.
+
+Upload file in unsupported format.
+
+h) Utility (Copy file from one folder to another)
+
+Functional:
+
+Copy valid file.
+
+Paste in destination folder.
+
+Negative:
+
+Source file does not exist.
+
+Destination folder is read-only.
+
+i) Utility (Export Excel to Text File)
+
+Functional:
+
+Export with valid Excel file.
+
+Check formatting in text file.
+
+Negative:
+
+Try with corrupted Excel file.
+
+Empty Excel sheet.
+
+Q2. Test Data / Scenarios for Programs
+
+a) Program to find square of integer
+
+Valid: 2 → 4, -3 → 9, 0 → 0.
+
+Invalid: Characters (e.g., “A”), special symbols (“#”).
+
+b) Program to count words in file
+
+Valid: File with 10 words.
+
+Boundary: Empty file (0 words).
+
+Large file with thousands of words.
+
+Q3. Detailed Test Cases
+
+a) Login with valid credentials
+
+Precondition: User registered.
+
+Steps: Enter username & password → Click Login.
+
+Test Data: user1 / pass1.
+
+Expected: Login successful, dashboard opens.
+
+b) Change Password
+
+Precondition: User logged in.
+
+Steps: Enter old password, enter new password twice, save.
+
+Expected: Password updated, confirmation message.
+
+c) Forgot Password
+
+Precondition: User account exists.
+
+Steps: Click “Forgot password” → Enter email → Receive reset link.
+
+Expected: Reset link received, new password set.
+
+d) Reply to Mail Feature
+
+Precondition: Email received.
+
+Steps: Open email → Click Reply → Type message → Send.
+
+Expected: Reply sent to original sender.
+
+Q4. Top 5/10 Important Functional Test Scenarios
+
+For Pen
+
+Write on paper.
+
+Ink flow smooth.
+
+Cap opens/closes.
+
+Ink doesn’t leak.
+
+Works on different surfaces.
+
+Negative: Try writing on wet paper, overuse beyond ink capacity.
+
+For Lift
+
+Open/close doors.
+
+Move up/down to selected floor.
+
+Emergency stop button works.
+
+Overload alert.
+
+Negative: Enter invalid floor (non-existent).
+
+For TV Remote
+
+Power on/off TV.
+
+Change channels.
+
+Adjust volume.
+
+Battery low warning.
+
+Negative: Press multiple buttons at once.
+
+For Bottle
+
+Holds water without leakage.
+
+Cap tightens properly.
+
+Easy to pour.
+
+Capacity matches label.
+
+Negative: Drop bottle to test durability.
+
+For Mobile
+
+Make/receive calls.
+
+Send SMS.
+
+Connect to internet.
+
+App installation.
+
+Negative: Wrong SIM card, no network area.
+
+Q5. Example Checklists
+
+Telephone Bill
+
+Correct customer name.
+
+Billing period correct.
+
+Usage charges correct.
+
+Tax calculation correct.
+
+Shopping Bill
+
+Item names & quantities.
+
+Discounts applied correctly.
+
+Total amount correct.
+
+University Exam Result Card
+
+Student details correct.
+
+Subjects & marks shown.
+
+Pass/Fail calculation correct.
+
+Train Ticket
+
+Train number, date, time correct.
+
+Passenger details correct.
+
+Fare calculated correctly.
+
+Q6. Equivalence Class Partitioning / BVA Examples
+
+a) Temperature Display (20–26 Comfortable, >26 Hot, <20 Cool)
+
+Valid: 22 (Comfortable), 27 (Hot), 15 (Cool).
+
+Boundary: 19, 20, 26, 27.
+
+b) Leap Year Program
+
+Valid: 2024 (Leap), 2023 (Not leap).
+
+Boundary: 2000 (leap, divisible by 400).
+
+c) Discount Rule (Marks >60%, additional discount if earlier course)
+
+Valid: 65% + new student → 10%.
+
+Valid: 65% + old student → 15%.
+
+Invalid: 55% marks → No discount.
+
+d) Triangle Program
+
+Input: (3,3,3) → Equilateral.
+
+(3,4,4) → Isosceles.
+
+(3,4,5) → Scalene.
+
+(1,2,3) → Not a triangle.
+
+Q7. If Google/Facebook releases new changes, what testing to conduct?
+
+Sanity Testing → New features work.
+
+Regression Testing → Old features not broken.
+
+Compatibility Testing → Across browsers/devices.
+
+UI/Usability Testing → Layout not disturbed.
+
+✅ That completes Application Testing (Functional).
+
+👉 Next would be Section 4 – Application: Other Testing (Usability, Performance, Security, Compatibility, etc.).
+Do you want me to cover that next?
+
+You said:
+yes
+ChatGPT said:
+
+Perfect 👌 Let’s continue with Section 4 – Application: Other Testing. This section focuses on Usability, Performance, Security, Compatibility, UI scenarios for real-world applications.
+
+✅ 4. Application – Other Testing
+Q1. Usability Test Scenarios (Example: Pen, Lift, Mobile, Bottle, etc.)
+
+Usability = “How easy and comfortable for end users.”
+
+Pen: Easy grip, comfortable writing, weight not too heavy, cap can be opened easily.
+
+Lift: Buttons labeled clearly, emergency instructions visible, floor numbers displayed.
+
+Mobile: Menu navigation simple, icons understandable, settings easy to find.
+
+Bottle: Easy to open cap, ergonomic design for holding, spill-free pouring.
+
+Q2. Performance Testing Example (Email Application)
+
+Load test: Check response time for sending/receiving 1000 mails simultaneously.
+
+Stress test: Try sending huge attachments repeatedly.
+
+Endurance test: Keep mailbox logged in for 24 hrs & send/receive emails continuously.
+
+Scalability test: Increase number of users step by step (e.g., 100 → 1000).
+
+Q3. Browser Compatibility Testing for Google
+
+Test across browsers: Chrome, Firefox, Edge, Safari, Opera.
+
+Test across versions: Latest + 1 previous version.
+
+Test across OS: Windows, Linux, Mac, Android, iOS.
+
+Validate rendering: Fonts, colors, images, alignment, functionality (search, auto-suggest).
+
+Q4. Testing Gmail (or any application) in another language (e.g., Chinese)
+
+Apart from functionality, check:
+
+Localization (L10N): Translations correct for labels, error messages.
+
+Internationalization (I18N): UI supports double-byte characters (e.g., Chinese, Japanese).
+
+Date/Time/Number formats follow local conventions.
+
+Sorting/search works with local characters.
+
+Right-to-left languages (Arabic/Hebrew) supported correctly.
+
+Q5. Examples of UI-Related Defects
+
+Overlapping text in buttons.
+
+Scroll bar missing for long page.
+
+Images not aligned in responsive mode (mobile view).
+
+Q6. Compatibility Testing Examples
+
+Software works on different OS (Windows/Linux).
+
+App works on different mobile screen sizes.
+
+Web app supports multiple browsers.
+
+Q7. Why Installation Testing is Needed? What to Check?
+
+To ensure software installs/uninstalls/updates smoothly.
+
+Check:
+
+Disk space validation.
+
+Rollback if installation fails.
+
+Shortcuts created properly.
+
+Upgrade from old version works.
+
+Q8. At Which Level Performance/Security/Compatibility Testing is Done? Why?
+
+Done at System Testing level.
+
+Because it validates complete end-to-end behavior of application under real environment.
+
+Q9. Cyclomatic Complexity
+
+Used in white-box testing.
+
+Formula: E - N + 2P (Edges - Nodes + Connected Components).
+
+Helps determine minimum number of test cases to cover all paths.
+
+Q10. Which Type of Defects White-Box Testing Cannot Locate?
+
+Missing requirements.
+
+User interface issues.
+
+Usability problems.
+
+Q11. Load vs Stress vs Endurance Testing
+
+Load: System under expected number of users.
+
+Stress: Beyond expected (extreme load).
+
+Endurance: Long time usage (memory leaks, performance degradation).
+
+Q12. Functional vs Performance Testing
+
+Functional: Validates what system does (requirements).
+
+Performance: Validates how fast/stable system works (speed, scalability).
+
+Q13. What You Need to Do Non-Functional Testing?
+
+Tools (JMeter, LoadRunner, Burp Suite).
+
+Proper test environment (close to production).
+
+Metrics definition (response time, TPS, CPU/memory usage).
+
+Workload model (number of users, transaction mix).

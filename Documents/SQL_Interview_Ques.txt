@@ -1,0 +1,38 @@
+1. What is a Database Schema and Why is It Important?
+2. Explain the Difference Between a Primary Key and a Foreign Key.
+3. What is CRUD Operations?
+4. What are the Different Types of Joins and How do They Work?
+5. How to Ensure Data Integrity in a Relational Database?
+6. What are the ACID Properties in a Database and Why are They Important?
+7. What is normalization? Explain the Importance of Data Normalization.
+8. What are the Common SQL Functions Used for Data Aggregation?
+9. Describe the Process of Database Normalization and Denormalization.
+10. Difference between delete, truncate and drop?
+11. what are different SQL statements?
+12. Difference between inner join/equi join  and outer join?
+13. what is mean by self join?
+14. difference between equi join and non equi join?
+15. difference between single row function and multi row function?
+16. what is mean by subquery?
+17. Difference between single row subquery and multi row subquery?
+18. What is mean by corelated subquery?
+19. what are the different set operators ?what is the result set for intersect set operator?
+20. What is check constraints?
+21. What is data integrity? 
+22. What is Null value? how it is different from zero?
+23. What is the use of distinct keyword?
+24. What is RR format of Date?
+25. In which scenario Group By clause used? Explain with an example?
+26. How to exclude rows based on group functions from the O/P?
+27. What will happen when commit command executed? and Which SQL statements are autocommit?
+28. what is read consistency?
+30. What is the use of savepoint?
+31. Is it possible to recover the table after drop?
+32. What is composite Key? 
+33. What is the difference between System Privilege and Object Privilege?
+34. What is the role of Index?
+35. What is view ? WHat are the advantages of view?
+36. What is sequence ? How sequence helpful?
+37. What is the difference between On Delete Cascade and On Delete Set Null ?
+
+
